@@ -10,7 +10,7 @@ Within your Jupyter folder after running the file, an 'outputs' folder will be g
 
 BEFORE RUNNING
  1. Ensure that bogdata20240416.csv is in your projects 'data' folder.
- 2. Have a Microsoft Azure OpenAI model deployed. I started the one month free trial with $200 credit and used GPT-4.1-mini for all work.
+ 2. Have a Microsoft Azure OpenAI model deployed. I started the one month free trial with $200 credit and used GPT-4.1-mini for all work. Make sure your model version is correct!
  3. Make an api.env file filled with the following. The first four are obtained from your Azure OpenAI model deployment information, while the SEC_USER_AGENT is your name and email ("John Doe johndoe@email.com"):
     - AZURE_OPENAI_USE_API_KEY
     - AZURE_OPENAI_ENDPOINT
