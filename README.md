@@ -1,5 +1,5 @@
 # Bankruptcy-and-Readability-Analysis
-
+As a disclosure, the .ipynb provided uses code provided for DATA 624 within Dr. Karasan's lecture notes, chiefly for the html to chunk functions.
 DATA AVAILABILITY
 The raw bog index data and SEC EDGAR filings are all publicly accessible. The Bog Data is contained for your convenience in this repository with a link to the source below, where the Bog Index data used in this study are publicly available from Professor Brian P. Miller's website and were introduced in Bonsall, Leone, Miller, and Rennekamp (2017) (https://doi.org/10.1016/j.jacceco.2017.03.002). The financial filings and corporate disclosure data analyzed in this study are publicly available through the U.S. Securities and Exchange Commission (SEC) EDGAR database at sec.gov.
 
